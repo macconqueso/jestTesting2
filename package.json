@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "jest": "^30.2.0",
+    "node": "^24.9.0",
+    "nodemon": "^3.1.10"
+  },
+  "scripts": {
+    "start": "nodemon main.js",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest-html-reporter": "^4.3.0"
+  }
+}
